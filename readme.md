@@ -110,6 +110,10 @@ Nesta parte fiz este alarme para um teste que foi feito pelo CLI, em que após o
 
 ![log](assets/20.png)
 
+11. Último passo do projeto
+
+Como último passo, após concluir o projeto eu encerrei os recursos que criei para não gerar custos.
+
 ---
 
 Este projeto faz parte de um desafio prático em Cloud: 
